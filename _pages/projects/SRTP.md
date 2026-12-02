@@ -55,5 +55,14 @@ author_profile: true
 
 ## 四、中期成果
 
-- **低保真原型**  [点击下载文件](../assets/低保真原型.zip)
-- **高保真原型**  [点击下载文件](../assets/高保真原型.zip)
+- **低保真原型**  [点击下载文件](/_pages/projects/media/低保真原型.zip)
+- **高保真原型**  [点击下载文件](/_pages/projects/media/高保真原型.zip)
+
+---
+
+## 五、结项成果
+
+- **结项报告**  [点击下载文件](/_pages/projects/media/成果报告.pdf)
+- **结项PPT**  [点击下载文件](/_pages/projects/media/SRTP结题答辩.pptx)
+- **代码**  [点击链接下载文件](https://pan.baidu.com/s/10rBoP5gu5fRLV_G5rj99gg?pwd=1111)
+- 链接: https://pan.baidu.com/s/10rBoP5gu5fRLV_G5rj99gg?pwd=1111 提取码: 1111 复制这段内容后打开百度网盘手机App，操作更方便哦
